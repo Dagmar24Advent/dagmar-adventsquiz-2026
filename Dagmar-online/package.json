@@ -1,0 +1,12 @@
+{
+  "name": "dagmar-adventsquiz-2026",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Adventsquiz 2026 mit 24 Fragen, Vorschau, Lösungshinweisen und geschützter Statistik.",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
