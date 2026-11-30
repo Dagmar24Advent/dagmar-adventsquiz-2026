@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiz-Statistik – Anmeldung</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <main class="page-wrap">
+    <section class="quiz-card">
+      <p class="eyebrow">Geschützter Bereich</p>
+      <h1>Quiz-Statistik</h1>
+      <p class="helper">Bitte melde dich mit deinem Admin-Passwort an.</p>
+      <form method="post" action="/admin/login">
+        <label for="password">Passwort</label>
+        <input id="password" name="password" type="password" required autocomplete="current-password" style="display:block;width:100%;margin:10px 0 18px;padding:13px;border:1px solid #dedbd5;border-radius:10px;font:inherit">
+        <button type="submit">Anmelden</button>
+      </form>
+      <p class="helper" style="margin-top:18px"><a href="/">Zurück zum Quiz</a></p>
+    </section>
+  </main>
+</body>
+</html>

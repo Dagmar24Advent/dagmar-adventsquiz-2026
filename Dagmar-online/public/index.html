@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f1ec">
+  <!-- TITEL IM BROWSER-TAB: Text zwischen <title> und </title> ändern. -->
+  <title>Advent Advent, ob ihr mein Büro schon kennt?</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <main class="page-wrap">
+    <header class="site-header">
+      <!-- KLEINE ÜBERSCHRIFT ÜBER DEM TITEL: Hier den Datums-/Hinweistext ändern. -->
+      <p class="eyebrow">1. bis 24. Dezember 2026</p>
+      <!-- SICHTBARER TITEL: Text zwischen <h1> und </h1> ändern. -->
+      <h1>Advent Advent, ob ihr mein Büro schon kennt?</h1>
+      <!-- UNTERTITEL: Diese Zeile kann angepasst oder entfernt werden. -->
+      <p class="intro">Jeden Tag eine neue Frage vom Architekturbüro Dagmar Chrobok-Dohmann</p>
+    </header>
+
+    <section id="preview-panel" class="preview-panel" hidden aria-label="Vorschau-Steuerung">
+      <div class="preview-title">
+        <strong>Vorschau-Modus</strong>
+        <span>Alle 24 Tage testen – Antworten werden nicht gespeichert.</span>
+      </div>
+      <div id="preview-start-controls">
+        <button id="preview-start" type="button">Vorschau starten</button>
+      </div>
+      <div id="preview-navigation" class="preview-navigation" hidden>
+        <button id="preview-previous" class="secondary" type="button">← Zurück</button>
+        <label class="preview-day-label" for="preview-day">Tag</label>
+        <select id="preview-day" aria-label="Vorschautag"></select>
+        <button id="preview-next" class="secondary" type="button">Weiter →</button>
+        <button id="preview-exit" class="text-button" type="button">Vorschau beenden</button>
+      </div>
+    </section>
+
+    <section class="quiz-card" aria-live="polite">
+      <div class="day-heading">
+        <p class="eyebrow" id="category-label">Adventsquiz 2026</p>
+        <h2 id="day-title">Quiz wird geladen …</h2>
+      </div>
+      <div id="quiz-content" class="quiz-content">
+        <p>Bitte einen Moment …</p>
+      </div>
+    </section>
+
+    <!-- HINWEIS UNTER DEM QUIZ: Kann angepasst oder entfernt werden. -->
+    <footer class="page-footer">Deine Antwort wird anonym für die Quiz-Statistik gespeichert.</footer>
+  </main>
+</body>
+</html>
