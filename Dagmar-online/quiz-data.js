@@ -49,7 +49,7 @@ module.exports = {
         "date": "2026-12-02",
         "categoryId": 1,
         "type": "multiple",
-        "text": "Welche Faktoren werden als erschwerend empfunden beim Ein- oder Wiedereinstieg?",
+        "text": "Welche Herausforderungen können den beruflichen Wiedereinstieg in die Architektur nach einer Pause, beispielsweise durch Elternzeit, erschweren?",
         "options": [
             "Elternzeitpause",
             "Nicht gut geregelte Arbeitszeiten",
